@@ -71,7 +71,7 @@ spring:
       path: /h2-console
   # Security
   security:
-    allowed-origins: ${ALLOWED_ORIGINS:"*"}
+    allowed-origins: ${ALLOWED_ORIGINS:*}
     secure-cookies: false
     jwt:
       secret-key: ${JWT_SECRET_KEY:"chavetesteP3T09XjY7v0uUfMub4vC/16bYYsfY4XLqkquEk6w2vI="}
@@ -98,7 +98,7 @@ management:
 --- # HOMOLOG PROFILE
 spring:
   config:
-    frontend-url: ${FRONTEND_URL:http://localhost:5173}
+    frontend-url: ${FRONTEND_URL}
     activate:
       on-profile: homologation
 # Datasource
@@ -110,7 +110,7 @@ spring:
   jpa:
     show-sql: true
     hibernate:
-      ddl-auto: create-only
+      ddl-auto: validate
     properties:
       hibernate:
         format_sql: true
@@ -140,6 +140,7 @@ logging:
 --- # PRODUCTION PROFILE
 spring:
   config:
+    frontend-url: ${FRONTEND_URL}
     activate:
       on-profile: production
 # Datasource
@@ -159,11 +160,6 @@ spring:
       secret-key: ${JWT_SECRET_KEY}
 # Logging
 logging:
-  level:
-    br:
-      com:
-        carloseduscc:
-          projetoestudos: debug
   file:
     name: app.log
 
