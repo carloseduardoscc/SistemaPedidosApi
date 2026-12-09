@@ -188,12 +188,13 @@
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <version>0.8.15</version>
+
                 <configuration>
-                    <includes>
-                        <include>**/application/**.class</include>
-                        <include>**/controller/**.class</include>
-                        <include>**/security/**.class</include>
-                    </includes>
+<!--                    <includes>-->
+<!--                        <include>**/application/**.class</include>-->
+<!--                        <include>**/controller/**.class</include>-->
+<!--                        <include>**/security/**.class</include>-->
+<!--                    </includes>-->
                 </configuration>
 
                 <executions>
