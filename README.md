@@ -1,8 +1,11 @@
-             # Sistema de Pedidos API
+# Sistema de Pedidos API
 
 API REST para gerenciamento de pedidos, construída como projeto de estudos e portfólio. A aplicação cobre o ciclo completo de uma compra, do pedido pendente à entrega ou cancelamento, com regras de negócio, controle de acesso por perfil e autenticação segura.
 
 O front-end que consome esta API está disponível em [SistemaPedidosWeb](https://github.com/carloseduardoscc/SistemaPedidosWeb).
+
+<img width="1820" height="2115" alt="Opera Instantâneo_2026-12-10_150050_localhost" src="https://github.com/user-attachments/assets/9e1806e2-a11d-4c6e-a248-d0b466998799" />
+<img width="870" height="338" alt="Screenshot 2026-12-10 160354" src="https://github.com/user-attachments/assets/e148202b-22e8-49f6-b4b6-bd97b03f485d" />
 
 ## Funcionalidades
 
